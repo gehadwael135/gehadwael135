@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi 👋 I'm Gehad Wael
 
-<!--
-**gehadwael135/gehadwael135** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Junior Flutter Developer
 
-Here are some ideas to get you started:
+📱 Building cross-platform mobile applications using Flutter & Dart.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+- Flutter
+- Dart
+- Firebase
+- Cubit / Bloc
+- REST APIs
+- Git & GitHub
+
+## Connect with me
+
+- LinkedIn: https://www.linkedin.com/in/gehad-wael-ab665437a/
+- Email: gehadwael823@gmail.com
